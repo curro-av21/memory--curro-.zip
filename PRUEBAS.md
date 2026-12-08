@@ -28,3 +28,29 @@ Escribe en `memory_stats_test.py` una función de prueba por ejercicio y comprue
   no debe salir;
 - al completar una partida en el juego, la tuya aparece en `data/mis_partidas.csv` y, si
   es de las mejores de su dificultad, en la clasificación.
+
+## Lo que he probado
+
+### Parte 1 · El juego
+
+Con `python logic_student.py`:
+- Descubrir una carta oculta: `True`. OK
+- Descubrir la misma carta otra vez: `False`. OK
+- Descubrir fuera del tablero (9, 9): `False`, sin error. OK
+- `resuelve_turno` con dos cartas: suma un movimiento. OK
+
+En la consola de Python:
+- Descubrir una tercera carta con dos pendientes: `False`. OK
+- `resuelve_turno` con 0 y con 1 carta pendiente: lanza `ValueError`. OK
+
+Jugando:
+- Partidas de 2x4, 2x6 y 4x4: se guardan en `data/mis_partidas.csv` y sale la clasificación de su dificultad. OK
+
+### Parte 2 · Las estadísticas
+
+Con `python memory_stats_test.py`:
+- Las cinco funciones dan lo mismo que los resultados esperados del README. OK
+- En el ranking FACIL, Félix y Gala empatan y sale antes Félix, que es más antiguo. OK
+- `ranking([])` da `[]` y `partidas_por_mes([])` da `{}`. OK
+- Empate a victorias entre Ana y Zoe: gana Ana. OK
+- En el tablero 6x6 no sale la partida más rápida porque no está terminada. OK

@@ -1,0 +1,4 @@
+id_partida,jugador,fecha,filas,columnas,movimientos,parejas,segundos,dificultad
+M001,Curro,2026-12-08 11:24,2,4,5,4,12,FACIL
+M002,Curro,2026-12-08 11:25,2,6,9,6,21,FACIL
+M003,Curro,2026-12-08 11:26,4,4,14,8,36,MEDIA

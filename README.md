@@ -331,3 +331,13 @@ Las partidas por mes del jugador Nadie son:
 - Uso correcto de las recomendaciones vistas en teoría.
 - Se valorará positivamente ampliar el juego (tamaños de tablero, contador de tiempo,
   marcador persistente) siempre que no rompa la API que espera el motor.
+
+## Uso de inteligencia artificial
+
+He usado IA de forma puntual para:
+
+- Revisar el código ya hecho y ver si faltaba algo de lo que pide el enunciado
+- Simplificar `memory_stats_test.py`. La salida es la misma.
+- Redactar la sección "Lo que he probado" de `PRUEBAS.md`. Las pruebas las he ejecutado yo.
+
+He revisado todo el código y puedo explicarlo y modificarlo.
